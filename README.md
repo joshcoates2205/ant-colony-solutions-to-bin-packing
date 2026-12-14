@@ -2,7 +2,7 @@
 
 A Python implementation of Ant Colony Optimisation (ACO) for distributing weighted items across a fixed number of bins while minimising the difference between the heaviest and lightest bins.
 
-Originally developed for ECM3412 – Nature-Inspired Computation at the University of Exeter during the 2024/25 academic year.
+Originally developed during my time at the University of Exeter.
 
 ## Features
 
